@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ornek-sinema",
+    "internalName": "OrnekSinema",
+    "name": "Örnek Sinema",
+    "version": 1,
+    "apiVersion": 1,
+    "lang": "tr",
+    "language": "tr",
+    "type": "movie-series",
+    "tvTypes": ["Movie", "TvSeries"],
+    "description": "Açık lisanslı test içerikleriyle Talha TV örnek sağlayıcısı.",
+    "entry": "talha/ornek-sinema/index.js",
+    "url": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/builds/OrnekSinema.cs3",
+    "status": 1
+  }
+]
