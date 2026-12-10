@@ -1,0 +1,6 @@
+// HDF catalog provider
+var BASE="https://www.hdfilmcehennemi.nl";
+function req(u){return Talha.http.get(u,{timeout:18000}).then(function(r){if(!r.ok)throw Error("HTTP "+r.status);return Talha.html(r.body);});}
+function t(n){return n?String(n.textContent||"").replace(/\s+/g," ").trim():"";}
+function cards(d){var o=[],seen={};[].slice.call(d.querySelectorAll('a.search-result,a[href*="/film/"],a[href*="/dizi/"]')).forEach(function(a){var u=a.href;if(u.indexOf(BASE+"/")!==0||seen[u])return;seen[u]=1;var im=a.querySelector("img"),title=t(a.querySelector("h4,.title"))||(im&&im.alt)||a.title||t(a);if(title)o.push({id:u,title:title,type:u.indexOf("/dizi/")>=0?"series":"movie",year:t(a.querySelector(".year")),poster:im?(im.getAttribute("data-src")||im.src):"",url:u});});return o;}
+registerProvider({search:function(q){var url=q?BASE+"/search?q="+encodeURIComponent(q):BASE+"/category/film-izle-2/";return req(url).then(cards);},load:function(i){return req(i.url||i.id).then(function(d){var m=d.querySelector('meta[property="og:image"]'),x=d.querySelector('meta[name="description"]');return{title:t(d.querySelector("h1"))||i.title,description:x?x.content:"",poster:m?m.content:i.poster||"",year:i.year||"",genres:[],episodes:[],catalogOnly:true};});},loadStreams:function(){return[];},getSubtitles:function(){return[];}});
