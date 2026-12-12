@@ -1,0 +1,11 @@
+[
+  {
+    "id": "dizipal",
+    "name": "Dizipal",
+    "version": "1.0.1",
+    "lang": "tr",
+    "type": "movie-series",
+    "description": "Dizipal film ve dizi kataloğu, arama, bölüm listesi ve site oynatıcısı.",
+    "entry": "talha/dizipal/index.js"
+  }
+]
