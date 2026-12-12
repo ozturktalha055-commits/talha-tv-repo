@@ -19,6 +19,15 @@
       "type": "movie-series",
       "description": "FullHDFilmizlesene film kataloğu, türler, ana sayfa rafları ve arama.",
       "entry": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/talha/fullhd-filmizlesene/index-v1.0.2.js"
+    },
+    {
+      "id": "cizgivedizi",
+      "name": "çizgivedizi",
+      "version": "1.0.0",
+      "lang": "tr",
+      "type": "movie-series",
+      "description": "çizgivedizi film ve dizi kataloğu, arama ve site oynatıcısı.",
+      "entry": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/talha/cizgivedizi/index-v1.0.0.js"
     }
   ],
   "manifestVersion": 1,
