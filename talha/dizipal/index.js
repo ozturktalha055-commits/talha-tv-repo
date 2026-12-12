@@ -47,6 +47,9 @@ registerProvider({
       if (movies.length) rows.push({ name: "Dizipal · Filmler", items: movies });
       if (series.length) rows.push({ name: "Dizipal · Diziler", items: series });
       return rows;
+    }).catch(function (error) {
+      Talha.log("Katalog HTTP ile alınamadı; Dizipal site kartı gösteriliyor: " + error.message);
+      return [{ name: "Dizipal", items: [{ id: "dizipal-site-home", title: "Dizipal’ı aç", type: "movie", year: "", poster: "", url: BASE + "/", _dizipalHome: true }] }];
     });
   },
   search: function (query, page) {
@@ -56,6 +59,7 @@ registerProvider({
   },
   load: function (item) {
     if (!item || !item.url) return Promise.reject(new Error("İçerik adresi eksik"));
+    if (item._dizipalHome || item.id === "dizipal-site-home") return Promise.resolve({ title: "Dizipal", description: "Dizipal kataloğunu uygulama içindeki sayfada aç.", poster: "", year: "", genres: [], episodes: [] });
     return getPage(item.url, BASE + "/").then(function (doc) { return detailFrom(doc, item); });
   },
   loadStreams: function (target) {
