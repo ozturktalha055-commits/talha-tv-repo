@@ -5,7 +5,7 @@
     {
       "id": "dizipal",
       "name": "Dizipal",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "lang": "tr",
       "type": "movie-series",
       "description": "Dizipal film ve dizi kataloğu, arama, bölüm listesi ve site oynatıcısı.",
@@ -14,11 +14,11 @@
     {
       "id": "fullhd-filmizlesene",
       "name": "FullHD Film İzlesene",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "lang": "tr",
       "type": "movie-series",
-      "description": "FullHDFilmizlesene katalog, arama ve uygulama içi site sayfası.",
-      "entry": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/talha/fullhd-filmizlesene/index-v1.0.1.js"
+      "description": "FullHDFilmizlesene film kataloğu, türler, ana sayfa rafları ve arama.",
+      "entry": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/talha/fullhd-filmizlesene/index-v1.0.2.js"
     }
   ],
   "manifestVersion": 1,
