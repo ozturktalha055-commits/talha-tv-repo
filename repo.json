@@ -9,7 +9,7 @@
       "lang": "tr",
       "type": "movie-series",
       "description": "Dizipal film ve dizi kataloğu, arama, bölüm listesi ve site oynatıcısı.",
-      "entry": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/talha/dizipal/index.js"
+      "entry": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/talha/dizipal/index-v1.0.1.js"
     }
   ],
   "manifestVersion": 1,
