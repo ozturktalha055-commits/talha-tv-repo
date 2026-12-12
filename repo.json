@@ -1,7 +1,11 @@
 {
   "name": "Talha TV + Cloudstream Repo",
   "description": "Talha TV JavaScript ve Cloudstream CS3 eklentileri",
-  "plugins": ["plugins.json"],
+  "plugins": [
+    "talha-plugins.json"
+  ],
   "manifestVersion": 1,
-  "pluginLists": ["https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/plugins.json"]
+  "pluginLists": [
+    "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/plugins.json"
+  ]
 }

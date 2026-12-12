@@ -1,22 +1,23 @@
 # Talha TV + Cloudstream Repo
 
-Bu repo, TalhaTV-AndroidTV v36 eklenti sistemine göre hazırlanmış JavaScript örnek sağlayıcısı ile ileride eklenecek Cloudstream CS3 eklentilerini aynı katalogda listeler.
+Talha TV eklentileri ve Cloudstream CS3 listesi aynı GitHub deposunda tutulur.
 
 ## Talha TV
 
-Ayarlar → Eklentiler → Repolar bölümüne şu adresi ekle:
+Uygulamada **Eklentiler → Repolar** bölümüne şu depo adresini ekle:
 
 `https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/repo.json`
 
-Uygulama `repo.json` içindeki `plugins` alanını okur; kayıt `id`, `version` ve `entry` alanlarını kullanır. JS sağlayıcısı `Talha.http` ağ köprüsüyle çalışacak şekilde tasarlanmalıdır. Bu repodaki örnek sağlayıcı, arama ve akış akışını göstermek için mock veri kullanır.
+Talha TV, `repo.json` içindeki `plugins` listesinden `talha-plugins.json` dosyasını okur. Dizipal sağlayıcısı `talha/dizipal/index.js` girişinden kurulur; ana sayfa katalogu, arama, dizi bölüm listesi ve site oynatıcısını sunar.
 
 ## Cloudstream
 
-`repo.json` içinde Cloudstream için `manifestVersion` ve `pluginLists` alanları da bulunur. `plugins.json` kaydındaki `url`, gelecekteki `builds/OrnekSinema.cs3` dosyasını gösterir. CS3 henüz derlenip eklenmediği için Cloudstream kurulumu şu an hazır değildir.
+Cloudstream listesi `repo.json` içindeki `pluginLists` alanından `plugins.json` dosyasına gider. Bu dosyadaki Cloudstream kayıtları Talha TV eklenti listesinden ayrı tutulur.
 
 ## Dosyalar
 
-- `repo.json` — ortak depo tanımı
-- `plugins.json` — iki platformun alanlarını taşıyan katalog
-- `talha/ornek-sinema/index.js` — Talha TV mock sağlayıcısı
-- `builds/` — Cloudstream CS3 derlemesi için hedef klasör
+- `repo.json` — iki istemci için depo tanımı
+- `talha-plugins.json` — Talha TV JS eklenti listesi
+- `talha/dizipal/index.js` — Dizipal Talha TV sağlayıcısı
+- `plugins.json` — Cloudstream eklenti listesi
+- `builds/` — Cloudstream `.cs3` derlemeleri
