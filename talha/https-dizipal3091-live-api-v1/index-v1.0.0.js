@@ -1,8 +1,8 @@
-/* https://dizipal3091.live — Talha TV yönetim panelinden üretildi. Seçiciler sitenin HTML'ine göre ayarlanır. */
+/* https://dizipal3092.live — Talha TV yönetim panelinden üretildi. Seçiciler sitenin HTML'ine göre ayarlanır. */
 var CFG = {
-  "id": "https-dizipal3091-live-api-v1",
-  "name": "https://dizipal3091.live",
-  "base": "https://dizipal3091.live",
+  "id": "https-dizipal3092-live-api-v1",
+  "name": "https://dizipal3092.live",
+  "base": "https://dizipal3092.live",
   "homePath": "/",
   "searchUrl": "/?s={q}",
   "itemSel": "article, .item, .movie",
