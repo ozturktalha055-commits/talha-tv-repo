@@ -32,11 +32,11 @@
     {
       "id": "yabancidizi",
       "name": "Yabancıdizi",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "lang": "tr",
       "type": "movie-series",
       "description": "Yabancıdizi film ve dizi kataloğu, arama ve site oynatıcısı.",
-      "entry": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/talha/yabancidizi/index-v1.0.1.js"
+      "entry": "https://raw.githubusercontent.com/ozturktalha055-commits/talha-tv-repo/main/talha/yabancidizi/index-v1.0.2.js"
     }
   ],
   "manifestVersion": 1,
