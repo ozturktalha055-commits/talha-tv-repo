@@ -1,0 +1,13 @@
+{
+  "rev": 1,
+  "updated": "2026-12-14T00:00:08.649Z",
+  "sites": [
+    {
+      "id": "dizipal",
+      "name": "Dizipal",
+      "base": "https://dizipal3091.live",
+      "api": "https://dizipal3091.live/api/v1",
+      "aliases": []
+    }
+  ]
+}
